@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Quiz Completed!</h1>
+    <p id="result-score"></p>
+    <p>Refresh to restart or go back to <a href="index.html">home</a>.</p>
+  </div>
+
+  <script>
+    const score = localStorage.getItem("score");
+    const total = localStorage.getItem("total");
+    document.getElementById("result-score").innerText = `You scored ${score} out of ${total}`;
+  </script>
+</body>
+</html>
